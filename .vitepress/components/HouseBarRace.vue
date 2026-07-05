@@ -1,7 +1,7 @@
 <script setup>
 import { ref, onMounted, onBeforeUnmount, nextTick } from 'vue'
 import * as echarts from 'echarts'
-import rawData from '../../data/Fang-Yuan-Shu-Ju.json'
+import rawData from '../../data/房源数据.json'
 
 const chartRef = ref(null)
 const errorMsg = ref('')
