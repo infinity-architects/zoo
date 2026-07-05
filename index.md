@@ -13,10 +13,20 @@ hero:
     - theme: alt
       text: API Examples
       link: /api-examples
+    - theme: alt
+      text: infinityPPT
+      link: /ppt/infinity-ppt
 
 features:
-  - title: 空间
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+  - icon: 
+      src: /img/infinityPPT_logo.png
+      alt: Infinity PPT Logo
+      width: 64
+      height: 64
+    title: infinityPPT图片批处理工具
+    details: 保留图片裁剪信息，支持一键批量替换。
+    link: /ppt/infinity-ppt
+    linkText: More
   - title: 向量
     details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
   - title: 线性
