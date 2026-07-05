@@ -7,14 +7,15 @@ hero:
   tagline: From the Chinese open-source community
   actions:
     - theme: brand
+      text: infinityPPT
+      link: /en/ppt/infinity-ppt
+    - theme: brand
       text: Housing Race
       link: /en/fangyuan
     - theme: alt
       text: API Examples
       link: /en/api-examples
-    - theme: alt
-      text: infinityPPT
-      link: /en/ppt/infinity-ppt
+    
 
 features:
   - icon:

@@ -28,11 +28,11 @@ export default defineConfig({
           {
             text: '示例',
             items: [
-              { text: 'Markdown 示例', link: '/markdown-examples' },
-              { text: 'Runtime API 示例', link: '/api-examples' },
-              { text: 'Echarts', link: '/you' },
+              { text: 'infinityPPT', link: '/ppt/infinity-ppt' },
               { text: 'Race', link: '/fangyuan' },
-              { text: 'infinityPPT', link: '/ppt/infinity-ppt' }
+              { text: 'Markdown Examples', link: '/markdown-examples' },
+              { text: 'Runtime API Examples', link: '/api-examples' },
+              { text: 'Echarts', link: '/you' }
             ]
           }
         ],
@@ -67,11 +67,13 @@ export default defineConfig({
           {
             text: 'Examples',
             items: [
+              { text: 'infinityPPT', link: '/en/ppt/infinity-ppt' },
+              { text: 'Race', link: '/en/fangyuan' },
               { text: 'Markdown Examples', link: '/en/markdown-examples' },
               { text: 'Runtime API Examples', link: '/en/api-examples' },
-              { text: 'Echarts', link: '/en/you' },
-              { text: 'Race', link: '/en/fangyuan' },
-              { text: 'infinityPPT', link: '/en/ppt/infinity-ppt' }
+              { text: 'Echarts', link: '/en/you' }
+              
+              
             ]
           }
         ],

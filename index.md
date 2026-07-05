@@ -4,18 +4,19 @@ layout: home
 
 hero:
   name: "ZOO"
-  text: "技术文档"
+  text: "建筑师技术文档"
   tagline: 来自中文开源社区
   actions:
+    - theme: brand
+      text: infinityPPT
+      link: /ppt/infinity-ppt
     - theme: brand
       text: Housing Race
       link: /fangyuan
     - theme: alt
       text: API Examples
       link: /api-examples
-    - theme: alt
-      text: infinityPPT
-      link: /ppt/infinity-ppt
+    
 
 features:
   - icon: 
