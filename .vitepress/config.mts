@@ -19,10 +19,14 @@ export default defineConfig({
       description: '建筑师技术文档',
 
       themeConfig: {
+
+
         nav: [
           { text: '首页', link: '/' },
           { text: '示例', link: '/markdown-examples' }
         ],
+
+
 
         sidebar: [
           {
@@ -37,9 +41,14 @@ export default defineConfig({
           }
         ],
 
+
+
         socialLinks: [
           { icon: 'github', link: 'https://github.com/infinity-architects/zoo' }
         ],
+
+
+
 
         footer: {
           message: 'Powered by VitePress.',
@@ -48,6 +57,8 @@ export default defineConfig({
         }
       }
     },
+
+
 
     en: {
       label: 'English',
@@ -58,10 +69,14 @@ export default defineConfig({
       description: 'Architect Technical Documentation',
 
       themeConfig: {
+
+
         nav: [
           { text: 'Home', link: '/en/' },
           { text: 'Examples', link: '/en/markdown-examples' }
         ],
+
+
 
         sidebar: [
           {
@@ -78,10 +93,17 @@ export default defineConfig({
           }
         ],
 
+
+
+
         socialLinks: [
           { icon: 'github', link: 'https://github.com/infinity-architects/zoo' }
         ],
 
+
+
+
+        
         footer: {
           message: 'Powered by VitePress.',
           copyright:

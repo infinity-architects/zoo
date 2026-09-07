@@ -65,6 +65,7 @@ Infinity PPT is designed for people who frequently revise presentations, proposa
   <a class="vp-button brand large" :href="downloadUrl" target="_blank" rel="noopener noreferrer">Download Plugin</a>
 </div>
 
+
 <style>
 .hero-card,
 .feature-card,
