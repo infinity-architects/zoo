@@ -6,7 +6,7 @@ lang: zh-CN
 ---
 
 <script setup>
-const downloadUrl = 'https://8-infinity.com/infinityPPT/infinityPPT.exe'
+const downloadUrl = 'https://8-infinity.com/infinityPPT/'
 
 const features = [
   {
